@@ -1,4 +1,4 @@
-[mysqld]
+ [mysqld]
 socket = /home/alisql/data3306/tmp/mysql.sock
 datadir = /home/alisql/data3306/data
 tmpdir = /home/alisql/data3306/tmp
